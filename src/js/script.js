@@ -11,11 +11,17 @@ window.onload = function(){
         },1000)
     },3000)
 }
-
-
-
-
-
 function trocar(cor){
     document.body.style.background = cor;
 }
+//MENU HAMBURGUER
+document.addEventListener('DOMContentLoaded',()=>{
+    const menuIcone=document.getElementById("menu-ícone");
+    const navMenu=document.querySelector("nav");
+    if (menuIcone && navMenu){
+    menuIcone.onclick=()=>{
+        navMenu.classList.toogle('active');
+        menuIcone.classList.toogle("open");    
+        }
+    }
+})
